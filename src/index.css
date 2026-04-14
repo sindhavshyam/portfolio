@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Momo+Trust+Sans:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rochester&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+
+.sansita-font {
+  font-family: "Sansita", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.great-vibes-regular {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    color: white;
+    overflow-x: hidden;
+    font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+    
+}
+
+.blur-nav{
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(30px);
+    background: rgba(255, 255, 255, 0.1);
+
+}
+
+.dot-pattern{
+    background-color: black;
+    background-image: radial-gradient(
+        circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0
+    );
+    background-size: 20px 20px;
+}   
+
+.shadow{
+    box-shadow: 0px 0px 20px rgb(3, 255, 74);
+}
+.blur-effect{
+    height : 50px;
+    width : 50px;
+    background-color: rgb(12, 231, 255);
+    -webkit-backdrop-filter: blur(10px);
+    filter: blur(40px);
+    
+}
+.glass-effect{
+   background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-color{
+    background: linear-gradient(to left, #F2F3E2,#B2E5F8,#F4B3EF) ;
+    color: transparent;
+    -webkit-background-clip: text;
+    font-weight:bold;
+}
